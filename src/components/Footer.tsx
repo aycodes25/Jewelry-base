@@ -41,7 +41,7 @@ export const Footer = () => {
             </ul>
           </div>
 
-          {/* Customer Care */}
+          {/* Customer Care  Section*/}
           <div>
             <h3 className="mb-4">Customer Care</h3>
             <ul className="space-y-2 text-neutral-400">
@@ -73,7 +73,7 @@ export const Footer = () => {
         </div>
 
         <div className="border-t border-neutral-800 mt-8 pt-8 text-center text-neutral-400">
-          <p>&copy; 2024 LUMIÈRE. All rights reserved.</p>
+          <p>&copy; 2025 LUMIÈRE. All rights reserved. | </p><a href="https://github.com/aycodes25">Developed by Aycodes25</a>
         </div>
       </div>
     </footer>
